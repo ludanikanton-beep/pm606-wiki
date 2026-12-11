@@ -1,0 +1,134 @@
+@use "../variables.scss" as *;
+
+/* Quartz-only infobox card. The Obsidian snippet remains independent. */
+.callout[data-callout="infobox"] {
+  --infobox-border: color-mix(in srgb, var(--gray) 35%, transparent);
+  box-sizing: border-box;
+  float: right;
+  clear: right;
+  width: min(320px, 42%);
+  margin: 0 0 1rem 1.25rem;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--infobox-border);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--light) 96%, var(--lightgray));
+  box-shadow: 0 8px 24px rgb(0 0 0 / 8%);
+}
+
+/* Quartz's generated callout label and the authored top heading are redundant. */
+.callout[data-callout="infobox"] > .callout-title,
+.callout[data-callout="infobox"] > .callout-content > h2:first-child {
+  display: none;
+}
+
+.callout[data-callout="infobox"] > .callout-content {
+  padding: 0.75rem;
+}
+
+.callout[data-callout="infobox"] h3 {
+  margin: 0.8rem -0.75rem 0.4rem;
+  padding: 0.45rem 0.75rem;
+  border: 0;
+  border-block: 1px solid var(--infobox-border);
+  border-radius: 0;
+  background: color-mix(in srgb, var(--lightgray) 55%, transparent);
+  color: var(--darkgray);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1.2;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.callout[data-callout="infobox"] h3 a[role="anchor"] {
+  display: none;
+}
+
+.callout[data-callout="infobox"] p {
+  width: 100%;
+  margin-block: 0.5rem 0;
+}
+
+.callout[data-callout="infobox"] img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 360px;
+  margin-inline: auto;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.callout[data-callout="infobox"] table {
+  width: 100%;
+  margin: 0;
+  border: 0;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+/* Infobox tables are key/value lists; their Markdown header row is visual noise. */
+.callout[data-callout="infobox"] table thead {
+  display: none;
+}
+
+.callout[data-callout="infobox"] table tr {
+  border-bottom: 1px solid var(--infobox-border);
+}
+
+.callout[data-callout="infobox"] table tr:last-child {
+  border-bottom: 0;
+}
+
+.callout[data-callout="infobox"] table td {
+  padding: 0.45rem 0.35rem;
+  border: 0;
+  vertical-align: top;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.callout[data-callout="infobox"] table td:first-child {
+  width: 42%;
+  padding-left: 0;
+  color: var(--darkgray);
+}
+
+.callout[data-callout="infobox"] table td:last-child {
+  padding-right: 0;
+}
+
+@media screen and ($mobile) {
+  .callout[data-callout="infobox"] {
+    float: none;
+    width: 100%;
+    max-width: none;
+    margin: 1rem 0 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgb(0 0 0 / 7%);
+  }
+
+  .callout[data-callout="infobox"] > .callout-content {
+    padding: 0.65rem;
+  }
+
+  .callout[data-callout="infobox"] h3 {
+    margin-inline: -0.65rem;
+    padding-inline: 0.65rem;
+  }
+
+  .callout[data-callout="infobox"] img {
+    max-height: min(52vh, 320px);
+  }
+
+  .callout[data-callout="infobox"] table {
+    table-layout: fixed;
+    font-size: 0.9rem;
+  }
+
+  .callout[data-callout="infobox"] table td:first-child {
+    width: 40%;
+  }
+}

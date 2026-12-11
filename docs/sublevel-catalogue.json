@@ -1,0 +1,1952 @@
+[
+  {
+    "name": "Sublevel 1-A",
+    "subtitle": "Linear",
+    "difficulty": "0",
+    "rating": "Peaceful",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Main/The Beginning/Sublevel 1-A.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_1-A"
+  },
+  {
+    "name": "Sublevel 1-B",
+    "subtitle": "The Beginning",
+    "difficulty": "0.5 / 1",
+    "rating": "Simple",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Main/The Beginning/Sublevel 1-B.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_1-B"
+  },
+  {
+    "name": "Sublevel 1-C",
+    "subtitle": "First Steps",
+    "difficulty": "0.3",
+    "rating": "Simple",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Main/The Beginning/Sublevel 1-C.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_1-C"
+  },
+  {
+    "name": "Sublevel 2-A",
+    "subtitle": "Settling In",
+    "difficulty": "1.3",
+    "rating": "Simple",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Main/The Beginning/Sublevel 2-A.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_2-A"
+  },
+  {
+    "name": "Sublevel 2-B",
+    "subtitle": "First Signs of Corruption",
+    "difficulty": "1.3",
+    "rating": "Simple",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Main/The Beginning/Sublevel 2-B.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_2-B"
+  },
+  {
+    "name": "Sublevel 2-C",
+    "subtitle": "Mismatch",
+    "difficulty": "1",
+    "rating": "Simple",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Main/The Beginning/Sublevel 2-C.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_2-C"
+  },
+  {
+    "name": "Sublevel 3-A",
+    "subtitle": "Backdoor",
+    "difficulty": "1.3",
+    "rating": "Simple",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Main/The Beginning/Sublevel 3-A.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_3-A"
+  },
+  {
+    "name": "Sublevel 3-B",
+    "subtitle": "Deeper Down",
+    "difficulty": "0.5",
+    "rating": "Simple",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Main/The Beginning/Sublevel 3-B.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_3-B"
+  },
+  {
+    "name": "Sublevel 3-C",
+    "subtitle": "Ever Steeper",
+    "difficulty": "1.7",
+    "rating": "Simple",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Main/The Beginning/Sublevel 3-C.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_3-C"
+  },
+  {
+    "name": "Sublevel 4-A",
+    "subtitle": "Unfamiliar Territory",
+    "difficulty": "2.4",
+    "rating": "Moderate",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Main/The Beginning/Sublevel 4-A.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_4-A"
+  },
+  {
+    "name": "Sublevel 4-B",
+    "subtitle": "Presence",
+    "difficulty": "1.4 - 1.7",
+    "rating": "Simple",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Main/The Beginning/Sublevel 4-B.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_4-B"
+  },
+  {
+    "name": "Sublevel 4-C",
+    "subtitle": "Faultline",
+    "difficulty": "2 - 2.5",
+    "rating": "Moderate",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Main/The Beginning/Sublevel 4-C.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_4-C"
+  },
+  {
+    "name": "Sublevel 5-A",
+    "subtitle": "Off the Rails",
+    "difficulty": "1.4",
+    "rating": "Simple",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Main/The Beginning/Sublevel 5-A.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_5-A"
+  },
+  {
+    "name": "Sublevel 5-B",
+    "subtitle": "Locked Away",
+    "difficulty": "2",
+    "rating": "Moderate",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Main/The Beginning/Sublevel 5-B.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_5-B"
+  },
+  {
+    "name": "Sublevel 5-C",
+    "subtitle": "Guessing Game",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Main/The Beginning/Sublevel 5-C.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_5-C"
+  },
+  {
+    "name": "Sublevel 6",
+    "subtitle": "Roadblock",
+    "difficulty": "3",
+    "rating": "Tricky",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Sublevel 6.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_6"
+  },
+  {
+    "name": "Sublevel 7",
+    "subtitle": "Meet Your Match",
+    "difficulty": "2.5",
+    "rating": "Moderate",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Sublevel 7.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_7"
+  },
+  {
+    "name": "Sublevel 8-A",
+    "subtitle": "Shallow Abyss",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Main/The Beginning/Sublevel 8-A.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_8-A"
+  },
+  {
+    "name": "Sublevel 8-B",
+    "subtitle": "Step into Shadow",
+    "difficulty": "3.3",
+    "rating": "Tricky",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Main/The Beginning/Sublevel 8-B.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_8-B"
+  },
+  {
+    "name": "Sublevel 8-C",
+    "subtitle": "Four Corners",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Main/The Beginning/Sublevel 8-C.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_8-C"
+  },
+  {
+    "name": "Sublevel 9-A",
+    "subtitle": "Cycle Through",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Main/The Beginning/Sublevel 9-A.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_9-A"
+  },
+  {
+    "name": "Sublevel 9-B",
+    "subtitle": "Blind Faith",
+    "difficulty": "3.6",
+    "rating": "Tricky",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Main/The Beginning/Sublevel 9-B.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_9-B"
+  },
+  {
+    "name": "Sublevel 9-C",
+    "subtitle": "Clashing Borders",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Main/The Beginning/Sublevel 9-C.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_9-C"
+  },
+  {
+    "name": "Sublevel 10",
+    "subtitle": "Warning",
+    "difficulty": "3.2",
+    "rating": "Tricky",
+    "mode": "Main",
+    "stage": "The Beginning",
+    "path": "content/Sublevels/Sublevel 10.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_10"
+  },
+  {
+    "name": "Sublevel 11",
+    "subtitle": "Pitstop",
+    "difficulty": "2",
+    "rating": "Moderate",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 11.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_11"
+  },
+  {
+    "name": "Sublevel 12-A",
+    "subtitle": "Tunnel Vision",
+    "difficulty": "0 / 4.3",
+    "rating": "Challenging",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 12-A.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_12-A"
+  },
+  {
+    "name": "Sublevel 12-B",
+    "subtitle": "Obstacle Course",
+    "difficulty": "3.5",
+    "rating": "Tricky",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 12-B.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_12-B"
+  },
+  {
+    "name": "Sublevel 12-C",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 12-C.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_12-C"
+  },
+  {
+    "name": "Sublevel 13-A",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 13-A.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_13-A"
+  },
+  {
+    "name": "Sublevel 13-B",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 13-B.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_13-B"
+  },
+  {
+    "name": "Sublevel 13-C",
+    "subtitle": "Security",
+    "difficulty": "3",
+    "rating": "Tricky",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 13-C.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_13-C"
+  },
+  {
+    "name": "Sublevel 13-D",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 13-D.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_13-D"
+  },
+  {
+    "name": "Sublevel 13-E",
+    "subtitle": "False Crevice",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 13-E.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_13-E"
+  },
+  {
+    "name": "Sublevel 14-A",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 14-A.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_14-A"
+  },
+  {
+    "name": "Sublevel 14-B",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 14-B.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_14-B"
+  },
+  {
+    "name": "Sublevel 14-C",
+    "subtitle": "Spiraling Danger",
+    "difficulty": "2.9 / 3 - 3.6",
+    "rating": "Tricky",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 14-C.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_14-C"
+  },
+  {
+    "name": "Sublevel 14-D",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 14-D.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_14-D"
+  },
+  {
+    "name": "Sublevel 14-E",
+    "subtitle": "Vast Labyrinth",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 14-E.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_14-E"
+  },
+  {
+    "name": "Sublevel 15-A",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 15-A.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_15-A"
+  },
+  {
+    "name": "Sublevel 15-B",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 15-B.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_15-B"
+  },
+  {
+    "name": "Sublevel 15-C",
+    "subtitle": "Keep Up",
+    "difficulty": "3.2",
+    "rating": "Tricky",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 15-C.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_15-C"
+  },
+  {
+    "name": "Sublevel 15-D",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 15-D.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_15-D"
+  },
+  {
+    "name": "Sublevel 15-E",
+    "subtitle": "Bridge",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 15-E.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_15-E"
+  },
+  {
+    "name": "Sublevel 16-A",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 16-A.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_16-A"
+  },
+  {
+    "name": "Sublevel 16-B",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 16-B.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_16-B"
+  },
+  {
+    "name": "Sublevel 16-C",
+    "subtitle": "Adrenaline Rush",
+    "difficulty": "4.3",
+    "rating": "Challenging",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 16-C.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_16-C"
+  },
+  {
+    "name": "Sublevel 16-D",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 16-D.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_16-D"
+  },
+  {
+    "name": "Sublevel 16-E",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 16-E.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_16-E"
+  },
+  {
+    "name": "Sublevel 17-A",
+    "subtitle": "Step by Step",
+    "difficulty": "2.6",
+    "rating": "Moderate",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 17-A.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_17-A"
+  },
+  {
+    "name": "Sublevel 17-B",
+    "subtitle": "Treasure Trove",
+    "difficulty": "2.9 / 4",
+    "rating": "Challenging",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 17-B.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_17-B"
+  },
+  {
+    "name": "Sublevel 17-C",
+    "subtitle": "Open Mazeophobia",
+    "difficulty": "3",
+    "rating": "Tricky",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 17-C.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_17-C"
+  },
+  {
+    "name": "Sublevel 17-D",
+    "subtitle": "Press By Press",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 17-D.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_17-D"
+  },
+  {
+    "name": "Sublevel 17-E",
+    "subtitle": "Closeted Mazeophobia",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 17-E.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_17-E"
+  },
+  {
+    "name": "S-17",
+    "subtitle": "Sudden Relocation",
+    "difficulty": "0",
+    "rating": "Peaceful",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/S-17.md",
+    "source": "https://remembertosmile.fandom.com/wiki/S-17"
+  },
+  {
+    "name": "Sublevel 18-A",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 18-A.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_18-A"
+  },
+  {
+    "name": "Sublevel 18-B",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 18-B.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_18-B"
+  },
+  {
+    "name": "Sublevel 18-C",
+    "subtitle": "Spiritual Wandering",
+    "difficulty": "2.7",
+    "rating": "Moderate",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 18-C.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_18-C"
+  },
+  {
+    "name": "Sublevel 18-D",
+    "subtitle": "Spiritual Crowd",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 18-D.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_18-D"
+  },
+  {
+    "name": "Sublevel 18-E",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 18-E.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_18-E"
+  },
+  {
+    "name": "Sublevel 19-A",
+    "subtitle": "Boxed In",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 19-A.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_19-A"
+  },
+  {
+    "name": "Sublevel 19-B",
+    "subtitle": "Patterns Galore",
+    "difficulty": "4.3",
+    "rating": "Challenging",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 19-B.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_19-B"
+  },
+  {
+    "name": "Sublevel 19-C",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 19-C.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_19-C"
+  },
+  {
+    "name": "Sublevel 20",
+    "subtitle": "Trial",
+    "difficulty": "3.7",
+    "rating": "Tricky",
+    "mode": "Main",
+    "stage": "Rock Bottom",
+    "path": "content/Sublevels/Main/Rock Bottom/Sublevel 20.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_20"
+  },
+  {
+    "name": "Sublevel 21",
+    "subtitle": "Toe Into Madness",
+    "difficulty": "2.5",
+    "rating": "Moderate",
+    "mode": "Main",
+    "stage": "Continued Journey",
+    "path": "content/Sublevels/Main/Continued Journey/Sublevel 21.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_21"
+  },
+  {
+    "name": "Sublevel 22",
+    "subtitle": "Unleashed Insanity",
+    "difficulty": "2.8",
+    "rating": "Moderate",
+    "mode": "Main",
+    "stage": "Continued Journey",
+    "path": "content/Sublevels/Main/Continued Journey/Sublevel 22.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_22"
+  },
+  {
+    "name": "Sublevel 22-A",
+    "subtitle": "Into the Rainbow",
+    "difficulty": "3.3",
+    "rating": "Tricky",
+    "mode": "Main",
+    "stage": "Continued Journey",
+    "path": "content/Sublevels/Main/Continued Journey/Sublevel 22-A.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_22-A"
+  },
+  {
+    "name": "Sublevel 23",
+    "subtitle": "Red Queen's Race",
+    "difficulty": "2.5",
+    "rating": "Moderate",
+    "mode": "Main",
+    "stage": "Continued Journey",
+    "path": "content/Sublevels/Main/Continued Journey/Sublevel 23.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_23"
+  },
+  {
+    "name": "Sublevel 24",
+    "subtitle": "Inverted Terror",
+    "difficulty": "4",
+    "rating": "Challenging",
+    "mode": "Main",
+    "stage": "Continued Journey",
+    "path": "content/Sublevels/Main/Continued Journey/Sublevel 24.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_24"
+  },
+  {
+    "name": "Sublevel 25",
+    "subtitle": "Dissembler",
+    "difficulty": "3.2",
+    "rating": "Tricky",
+    "mode": "Main",
+    "stage": "Continued Journey",
+    "path": "content/Sublevels/Main/Continued Journey/Sublevel 25.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_25"
+  },
+  {
+    "name": "Sublevel 26",
+    "subtitle": "Glimpses of Normality",
+    "difficulty": "2.7",
+    "rating": "Moderate",
+    "mode": "Main",
+    "stage": "Continued Journey",
+    "path": "content/Sublevels/Main/Continued Journey/Sublevel 26.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_26"
+  },
+  {
+    "name": "Sublevel 27",
+    "subtitle": "Corruption Velocity 1.0",
+    "difficulty": "2.2",
+    "rating": "Moderate",
+    "mode": "Main",
+    "stage": "Continued Journey",
+    "path": "content/Sublevels/Main/Continued Journey/Sublevel 27.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_27"
+  },
+  {
+    "name": "Sublevel 28",
+    "subtitle": "Corrupted Dust",
+    "difficulty": "4",
+    "rating": "Challenging",
+    "mode": "Main",
+    "stage": "Continued Journey",
+    "path": "content/Sublevels/Main/Continued Journey/Sublevel 28.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_28"
+  },
+  {
+    "name": "Sublevel 29",
+    "subtitle": "Semi-Passage Horizon",
+    "difficulty": "4.3",
+    "rating": "Challenging",
+    "mode": "Main",
+    "stage": "Continued Journey",
+    "path": "content/Sublevels/Main/Continued Journey/Sublevel 29.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_29"
+  },
+  {
+    "name": "Sublevel 30",
+    "subtitle": "Workshop",
+    "difficulty": "3.7",
+    "rating": "Tricky",
+    "mode": "Main",
+    "stage": "Continued Journey",
+    "path": "content/Sublevels/Main/Continued Journey/Sublevel 30.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_30"
+  },
+  {
+    "name": "Sublevel 31",
+    "subtitle": "[UNTITLED]",
+    "difficulty": "1.2",
+    "rating": "Simple",
+    "mode": "Main",
+    "stage": "Abyssal Descent",
+    "path": "content/Sublevels/Main/Abyssal Descent/Sublevel 31.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_31"
+  },
+  {
+    "name": "Sublevel 32",
+    "subtitle": "Blackout",
+    "difficulty": "4.1",
+    "rating": "Challenging",
+    "mode": "Main",
+    "stage": "Abyssal Descent",
+    "path": "content/Sublevels/Main/Abyssal Descent/Sublevel 32.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_32"
+  },
+  {
+    "name": "Sublevel 33",
+    "subtitle": "[UNTITLED]",
+    "difficulty": "3.4",
+    "rating": "Tricky",
+    "mode": "Main",
+    "stage": "Abyssal Descent",
+    "path": "content/Sublevels/Main/Abyssal Descent/Sublevel 33.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_33"
+  },
+  {
+    "name": "Sublevel 34",
+    "subtitle": "[UNTITLED]",
+    "difficulty": "4.1",
+    "rating": "Challenging",
+    "mode": "Main",
+    "stage": "Abyssal Descent",
+    "path": "content/Sublevels/Main/Abyssal Descent/Sublevel 34.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_34"
+  },
+  {
+    "name": "Sublevel 34-A",
+    "subtitle": "[UNTITLED]",
+    "difficulty": "N/A",
+    "rating": "N/A",
+    "mode": "Main",
+    "stage": "Abyssal Descent",
+    "path": "content/Sublevels/Main/Abyssal Descent/Sublevel 34-A.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_34-A"
+  },
+  {
+    "name": "Sublevel 34-B",
+    "subtitle": "[UNTITLED]",
+    "difficulty": "N/A",
+    "rating": "N/A",
+    "mode": "Main",
+    "stage": "Abyssal Descent",
+    "path": "content/Sublevels/Main/Abyssal Descent/Sublevel 34-B.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_34-B"
+  },
+  {
+    "name": "Sublevel 35",
+    "subtitle": "Divergence",
+    "difficulty": "4.2",
+    "rating": "Challenging",
+    "mode": "Main",
+    "stage": "Abyssal Descent",
+    "path": "content/Sublevels/Main/Abyssal Descent/Sublevel 35.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_35"
+  },
+  {
+    "name": "Sublevel 35-A",
+    "subtitle": "[UNTITLED]",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Abyssal Descent",
+    "path": "content/Sublevels/Main/Abyssal Descent/Sublevel 35-A.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_35-A"
+  },
+  {
+    "name": "Sublevel 36",
+    "subtitle": "Lost Author",
+    "difficulty": "3",
+    "rating": "Tricky",
+    "mode": "Main",
+    "stage": "Abyssal Descent",
+    "path": "content/Sublevels/Main/Abyssal Descent/Sublevel 36.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_36"
+  },
+  {
+    "name": "Sublevel 37",
+    "subtitle": "First-Degree Loss",
+    "difficulty": "3.6",
+    "rating": "Tricky",
+    "mode": "Main",
+    "stage": "Abyssal Descent",
+    "path": "content/Sublevels/Main/Abyssal Descent/Sublevel 37.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_37"
+  },
+  {
+    "name": "Sublevel 38",
+    "subtitle": "Second-Degree Loss",
+    "difficulty": "4.8",
+    "rating": "Challenging",
+    "mode": "Main",
+    "stage": "Abyssal Descent",
+    "path": "content/Sublevels/Main/Abyssal Descent/Sublevel 38.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_38"
+  },
+  {
+    "name": "Sublevel 39",
+    "subtitle": "Third-Degree Loss",
+    "difficulty": "5 - 5.3",
+    "rating": "Hazardous",
+    "mode": "Main",
+    "stage": "Abyssal Descent",
+    "path": "content/Sublevels/Main/Abyssal Descent/Sublevel 39.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_39"
+  },
+  {
+    "name": "Sublevel 40",
+    "subtitle": "Studio",
+    "difficulty": "4.8",
+    "rating": "Challenging",
+    "mode": "Main",
+    "stage": "Abyssal Descent",
+    "path": "content/Sublevels/Main/Abyssal Descent/Sublevel 40.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_40"
+  },
+  {
+    "name": "Sublevel 41",
+    "subtitle": "",
+    "difficulty": "0.3",
+    "rating": "Peaceful",
+    "mode": "Main",
+    "stage": "Giant's Well",
+    "path": "content/Sublevels/Main/Giant's Well/Sublevel 41.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_41"
+  },
+  {
+    "name": "Sublevel 42",
+    "subtitle": "",
+    "difficulty": "4",
+    "rating": "Challenging",
+    "mode": "Main",
+    "stage": "Giant's Well",
+    "path": "content/Sublevels/Main/Giant's Well/Sublevel 42.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_42"
+  },
+  {
+    "name": "Sublevel 43",
+    "subtitle": "",
+    "difficulty": "3",
+    "rating": "Tricky",
+    "mode": "Main",
+    "stage": "Giant's Well",
+    "path": "content/Sublevels/Main/Giant's Well/Sublevel 43.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_43"
+  },
+  {
+    "name": "Sublevel 44",
+    "subtitle": "",
+    "difficulty": "N/A",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Giant's Well",
+    "path": "content/Sublevels/Main/Giant's Well/Sublevel 44.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_44"
+  },
+  {
+    "name": "Sublevel 45",
+    "subtitle": "",
+    "difficulty": "N/A",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Giant's Well",
+    "path": "content/Sublevels/Main/Giant's Well/Sublevel 45.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_45"
+  },
+  {
+    "name": "Sublevel 46",
+    "subtitle": "",
+    "difficulty": "N/A",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Giant's Well",
+    "path": "content/Sublevels/Main/Giant's Well/Sublevel 46.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_46"
+  },
+  {
+    "name": "Sublevel 47",
+    "subtitle": "",
+    "difficulty": "N/A",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Giant's Well",
+    "path": "content/Sublevels/Main/Giant's Well/Sublevel 47.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_47"
+  },
+  {
+    "name": "Sublevel 48",
+    "subtitle": "",
+    "difficulty": "N/A",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Giant's Well",
+    "path": "content/Sublevels/Main/Giant's Well/Sublevel 48.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_48"
+  },
+  {
+    "name": "Sublevel 49",
+    "subtitle": "",
+    "difficulty": "N/A",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Giant's Well",
+    "path": "content/Sublevels/Main/Giant's Well/Sublevel 49.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_49"
+  },
+  {
+    "name": "Sublevel 50",
+    "subtitle": "",
+    "difficulty": "N/A",
+    "rating": "Pending",
+    "mode": "Main",
+    "stage": "Giant's Well",
+    "path": "content/Sublevels/Main/Giant's Well/Sublevel 50.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_50"
+  },
+  {
+    "name": "Apoapsis",
+    "subtitle": "Enlightened Cosmos",
+    "difficulty": "3.6",
+    "rating": "Tricky",
+    "mode": "Innerworkings",
+    "stage": "Innerworkings",
+    "path": "content/Sublevels/Innerworkings/Innerworkings/Apoapsis.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Apoapsis"
+  },
+  {
+    "name": "Periapsis",
+    "subtitle": "Beyond the Cosmos",
+    "difficulty": "4.8",
+    "rating": "Challenging",
+    "mode": "Innerworkings",
+    "stage": "Innerworkings",
+    "path": "content/Sublevels/Innerworkings/Innerworkings/Periapsis.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Periapsis"
+  },
+  {
+    "name": "Maintenance Hub",
+    "subtitle": "Behind the Scenes",
+    "difficulty": "0",
+    "rating": "Peaceful",
+    "mode": "Innerworkings",
+    "stage": "Innerworkings",
+    "path": "content/Sublevels/Innerworkings/Innerworkings/Maintenance Hub.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Maintenance_Hub"
+  },
+  {
+    "name": "Pipes",
+    "subtitle": "",
+    "difficulty": "5 - 5.4",
+    "rating": "Hazardous",
+    "mode": "Innerworkings",
+    "stage": "Innerworkings",
+    "path": "content/Sublevels/Innerworkings/Innerworkings/Pipes.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Pipes"
+  },
+  {
+    "name": "Frost",
+    "subtitle": "",
+    "difficulty": "3 / 4",
+    "rating": "Tricky",
+    "mode": "Innerworkings",
+    "stage": "Innerworkings",
+    "path": "content/Sublevels/Innerworkings/Innerworkings/Frost.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Frost"
+  },
+  {
+    "name": "Woods",
+    "subtitle": "",
+    "difficulty": "3.8",
+    "rating": "Tricky",
+    "mode": "Innerworkings",
+    "stage": "Innerworkings",
+    "path": "content/Sublevels/Innerworkings/Innerworkings/Woods.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Woods"
+  },
+  {
+    "name": "Fear",
+    "subtitle": "",
+    "difficulty": "5.2 - 5.5",
+    "rating": "Hazardous",
+    "mode": "Innerworkings",
+    "stage": "Innerworkings",
+    "path": "content/Sublevels/Innerworkings/Innerworkings/Fear.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Fear"
+  },
+  {
+    "name": "Voices",
+    "subtitle": "",
+    "difficulty": "4 - 4.4",
+    "rating": "Challenging",
+    "mode": "Innerworkings",
+    "stage": "Innerworkings",
+    "path": "content/Sublevels/Innerworkings/Innerworkings/Voices.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Voices"
+  },
+  {
+    "name": "Heat",
+    "subtitle": "",
+    "difficulty": "3.7 / 4",
+    "rating": "Challenging",
+    "mode": "Innerworkings",
+    "stage": "Innerworkings",
+    "path": "content/Sublevels/Innerworkings/Innerworkings/Heat.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Heat"
+  },
+  {
+    "name": "Malice",
+    "subtitle": "",
+    "difficulty": "4.2 - 4.5",
+    "rating": "Challenging",
+    "mode": "Innerworkings",
+    "stage": "Innerworkings",
+    "path": "content/Sublevels/Innerworkings/Innerworkings/Malice.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Malice"
+  },
+  {
+    "name": "Between Reality",
+    "subtitle": "",
+    "difficulty": "0",
+    "rating": "Peaceful",
+    "mode": "Innerworkings",
+    "stage": "Innerworkings",
+    "path": "content/Sublevels/Innerworkings/Innerworkings/Between Reality.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Between_Reality"
+  },
+  {
+    "name": "Aegis",
+    "subtitle": "",
+    "difficulty": "7",
+    "rating": "Madness",
+    "mode": "Innerworkings",
+    "stage": "Innerworkings",
+    "path": "content/Sublevels/Innerworkings/Innerworkings/Aegis.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Aegis"
+  },
+  {
+    "name": "Gateway",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Innerworkings",
+    "stage": "Innerworkings",
+    "path": "content/Sublevels/Innerworkings/Innerworkings/Gateway.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Gateway"
+  },
+  {
+    "name": "Mirror",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Innerworkings",
+    "stage": "Innerworkings",
+    "path": "content/Sublevels/Innerworkings/Innerworkings/Mirror.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Mirror"
+  },
+  {
+    "name": "The Final Judgement",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Innerworkings",
+    "stage": "Innerworkings",
+    "path": "content/Sublevels/Innerworkings/Innerworkings/The Final Judgement.md",
+    "source": "https://remembertosmile.fandom.com/wiki/The_Final_Judgement"
+  },
+  {
+    "name": "Sublevel 1✨",
+    "subtitle": "Genesis",
+    "difficulty": "1 - 1.9",
+    "rating": "Simple",
+    "mode": "Special",
+    "stage": "New Beginnings",
+    "path": "content/Sublevels/Special/New Beginnings/Special Sublevel 1.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_1%E2%9C%A8"
+  },
+  {
+    "name": "Sublevel 2✨",
+    "subtitle": "First Signs of Confusion",
+    "difficulty": "1 - 1.9",
+    "rating": "Simple",
+    "mode": "Special",
+    "stage": "New Beginnings",
+    "path": "content/Sublevels/Special/New Beginnings/Special Sublevel 2.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_2%E2%9C%A8"
+  },
+  {
+    "name": "Sublevel 3✨",
+    "subtitle": "Spiraling Down",
+    "difficulty": "0.5 / 1",
+    "rating": "Simple",
+    "mode": "Special",
+    "stage": "New Beginnings",
+    "path": "content/Sublevels/Special/New Beginnings/Special Sublevel 3.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_3%E2%9C%A8"
+  },
+  {
+    "name": "Sublevel 4✨",
+    "subtitle": "Haunting",
+    "difficulty": "1.2 - 1.7",
+    "rating": "Simple",
+    "mode": "Special",
+    "stage": "New Beginnings",
+    "path": "content/Sublevels/Special/New Beginnings/Special Sublevel 4.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_4%E2%9C%A8"
+  },
+  {
+    "name": "Sublevel 5✨",
+    "subtitle": "Roaming Freely",
+    "difficulty": "1 - 3.7",
+    "rating": "Tricky",
+    "mode": "Special",
+    "stage": "New Beginnings",
+    "path": "content/Sublevels/Special/New Beginnings/Special Sublevel 5.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_5%E2%9C%A8"
+  },
+  {
+    "name": "Sublevel 6✨",
+    "subtitle": "Firewall",
+    "difficulty": "3.5",
+    "rating": "Tricky",
+    "mode": "Special",
+    "stage": "New Beginnings",
+    "path": "content/Sublevels/Special/New Beginnings/Special Sublevel 6.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_6%E2%9C%A8"
+  },
+  {
+    "name": "Sublevel 7✨",
+    "subtitle": "Take a Chance",
+    "difficulty": "0.5 - 3.4",
+    "rating": "Moderate",
+    "mode": "Special",
+    "stage": "New Beginnings",
+    "path": "content/Sublevels/Special/New Beginnings/Special Sublevel 7.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_7%E2%9C%A8"
+  },
+  {
+    "name": "Sublevel 8✨",
+    "subtitle": "Leap Into Terror",
+    "difficulty": "2.5 / 3 - 4",
+    "rating": "Tricky",
+    "mode": "Special",
+    "stage": "New Beginnings",
+    "path": "content/Sublevels/Special/New Beginnings/Special Sublevel 8.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_8%E2%9C%A8"
+  },
+  {
+    "name": "Sublevel 9✨",
+    "subtitle": "Empty Faith",
+    "difficulty": "1 - 3.7",
+    "rating": "Tricky",
+    "mode": "Special",
+    "stage": "New Beginnings",
+    "path": "content/Sublevels/Special/New Beginnings/Special Sublevel 9.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_9%E2%9C%A8"
+  },
+  {
+    "name": "Sublevel 10✨",
+    "subtitle": "Forewarning",
+    "difficulty": "3.5",
+    "rating": "Tricky",
+    "mode": "Special",
+    "stage": "New Beginnings",
+    "path": "content/Sublevels/Special/New Beginnings/Special Sublevel 10.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_10%E2%9C%A8"
+  },
+  {
+    "name": "Sublevel 11✨",
+    "subtitle": "",
+    "difficulty": "N/A",
+    "rating": "Pending",
+    "mode": "Special",
+    "stage": "Loss of Mind",
+    "path": "content/Sublevels/Special/Loss of Mind/Special Sublevel 11.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_11%E2%9C%A8"
+  },
+  {
+    "name": "Sublevel 12✨",
+    "subtitle": "Painted Skyscraper",
+    "difficulty": "2",
+    "rating": "Moderate",
+    "mode": "Special",
+    "stage": "Loss of Mind",
+    "path": "content/Sublevels/Special/Loss of Mind/Special Sublevel 12.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_12%E2%9C%A8"
+  },
+  {
+    "name": "Sublevel 13✨",
+    "subtitle": "Elite Security",
+    "difficulty": "2.8 - 4.5",
+    "rating": "Tricky",
+    "mode": "Special",
+    "stage": "Loss of Mind",
+    "path": "content/Sublevels/Special/Loss of Mind/Special Sublevel 13.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_13%E2%9C%A8"
+  },
+  {
+    "name": "Sublevel 14✨",
+    "subtitle": "Unraveling Madness",
+    "difficulty": "0.3 - 3.2",
+    "rating": "Tricky",
+    "mode": "Special",
+    "stage": "Loss of Mind",
+    "path": "content/Sublevels/Special/Loss of Mind/Special Sublevel 14.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_14%E2%9C%A8"
+  },
+  {
+    "name": "Sublevel 15✨",
+    "subtitle": "",
+    "difficulty": "N/A",
+    "rating": "Pending",
+    "mode": "Special",
+    "stage": "Loss of Mind",
+    "path": "content/Sublevels/Special/Loss of Mind/Special Sublevel 15.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_15%E2%9C%A8"
+  },
+  {
+    "name": "Sublevel 16✨",
+    "subtitle": "",
+    "difficulty": "N/A",
+    "rating": "Pending",
+    "mode": "Special",
+    "stage": "Loss of Mind",
+    "path": "content/Sublevels/Special/Loss of Mind/Special Sublevel 16.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_16%E2%9C%A8"
+  },
+  {
+    "name": "Sublevel 17✨",
+    "subtitle": "",
+    "difficulty": "N/A",
+    "rating": "Pending",
+    "mode": "Special",
+    "stage": "Loss of Mind",
+    "path": "content/Sublevels/Special/Loss of Mind/Special Sublevel 17.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_17%E2%9C%A8"
+  },
+  {
+    "name": "Sublevel 18✨",
+    "subtitle": "",
+    "difficulty": "N/A",
+    "rating": "Pending",
+    "mode": "Special",
+    "stage": "Loss of Mind",
+    "path": "content/Sublevels/Special/Loss of Mind/Special Sublevel 18.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_18%E2%9C%A8"
+  },
+  {
+    "name": "Sublevel 19✨",
+    "subtitle": "",
+    "difficulty": "N/A",
+    "rating": "Pending",
+    "mode": "Special",
+    "stage": "Loss of Mind",
+    "path": "content/Sublevels/Special/Loss of Mind/Special Sublevel 19.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_19%E2%9C%A8"
+  },
+  {
+    "name": "Sublevel 20✨",
+    "subtitle": "",
+    "difficulty": "N/A",
+    "rating": "Pending",
+    "mode": "Special",
+    "stage": "Loss of Mind",
+    "path": "content/Sublevels/Special/Loss of Mind/Special Sublevel 20.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Sublevel_20%E2%9C%A8"
+  },
+  {
+    "name": "Pipes✨",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Special",
+    "stage": "Inner Chaos",
+    "path": "content/Sublevels/Special/Inner Chaos/Special Pipes.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Pipes%E2%9C%A8"
+  },
+  {
+    "name": "Frost✨",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Special",
+    "stage": "Inner Chaos",
+    "path": "content/Sublevels/Special/Inner Chaos/Special Frost.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Frost%E2%9C%A8"
+  },
+  {
+    "name": "Woods✨",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Special",
+    "stage": "Inner Chaos",
+    "path": "content/Sublevels/Special/Inner Chaos/Special Woods.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Woods%E2%9C%A8"
+  },
+  {
+    "name": "Fear✨",
+    "subtitle": "",
+    "difficulty": "6",
+    "rating": "Deadly",
+    "mode": "Special",
+    "stage": "Inner Chaos",
+    "path": "content/Sublevels/Special/Inner Chaos/Special Fear.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Fear%E2%9C%A8"
+  },
+  {
+    "name": "Voices✨",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Special",
+    "stage": "Inner Chaos",
+    "path": "content/Sublevels/Special/Inner Chaos/Special Voices.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Voices%E2%9C%A8"
+  },
+  {
+    "name": "Heat✨",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Special",
+    "stage": "Inner Chaos",
+    "path": "content/Sublevels/Special/Inner Chaos/Special Heat.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Heat%E2%9C%A8"
+  },
+  {
+    "name": "Malice✨",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Special",
+    "stage": "Inner Chaos",
+    "path": "content/Sublevels/Special/Inner Chaos/Special Malice.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Malice%E2%9C%A8"
+  },
+  {
+    "name": "Aegis✨",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Pending",
+    "mode": "Special",
+    "stage": "Inner Chaos",
+    "path": "content/Sublevels/Special/Inner Chaos/Special Aegis.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Aegis%E2%9C%A8"
+  },
+  {
+    "name": "Retro Resort",
+    "subtitle": "",
+    "difficulty": "0",
+    "rating": "Peaceful",
+    "mode": "Retro Resort",
+    "stage": "Checking In",
+    "path": "content/Sublevels/Retro Resort/Checking In/Retro Resort.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Retro_Resort"
+  },
+  {
+    "name": "Level 1 RR",
+    "subtitle": "Seaside Plunge",
+    "difficulty": "2.2",
+    "rating": "Moderate",
+    "mode": "Retro Resort",
+    "stage": "Checking In",
+    "path": "content/Sublevels/Retro Resort/Checking In/Level 1 RR.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Level_1_RR"
+  },
+  {
+    "name": "Level 2 RR",
+    "subtitle": "Paradise Sands",
+    "difficulty": "3",
+    "rating": "Tricky",
+    "mode": "Retro Resort",
+    "stage": "Checking In",
+    "path": "content/Sublevels/Retro Resort/Checking In/Level 2 RR.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Level_2_RR"
+  },
+  {
+    "name": "Level 3 RR",
+    "subtitle": "Boardwalk",
+    "difficulty": "3",
+    "rating": "Tricky",
+    "mode": "Retro Resort",
+    "stage": "Checking In",
+    "path": "content/Sublevels/Retro Resort/Checking In/Level 3 RR.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Level_3_RR"
+  },
+  {
+    "name": "Level 4 RR",
+    "subtitle": "Sunset Towers",
+    "difficulty": "4.3",
+    "rating": "Challenging",
+    "mode": "Retro Resort",
+    "stage": "Sightseeing",
+    "path": "content/Sublevels/Retro Resort/Sightseeing/Level 4 RR.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Level_4_RR"
+  },
+  {
+    "name": "Level 5 RR",
+    "subtitle": "Captain's Suite",
+    "difficulty": "0.7",
+    "rating": "Simple",
+    "mode": "Retro Resort",
+    "stage": "Sightseeing",
+    "path": "content/Sublevels/Retro Resort/Sightseeing/Level 5 RR.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Level_5_RR"
+  },
+  {
+    "name": "Level 6 RR",
+    "subtitle": "Swimming Pool",
+    "difficulty": "3.2",
+    "rating": "Tricky",
+    "mode": "Retro Resort",
+    "stage": "Sightseeing",
+    "path": "content/Sublevels/Retro Resort/Sightseeing/Level 6 RR.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Level_6_RR"
+  },
+  {
+    "name": "Level 7 RR",
+    "subtitle": "Busted Boardwalk",
+    "difficulty": "4",
+    "rating": "Challenging",
+    "mode": "Retro Resort",
+    "stage": "Afterparty",
+    "path": "content/Sublevels/Retro Resort/Afterparty/Level 7 RR.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Level_7_RR"
+  },
+  {
+    "name": "Level 8 RR",
+    "subtitle": "Ichor Trials",
+    "difficulty": "4.5",
+    "rating": "Challenging",
+    "mode": "Retro Resort",
+    "stage": "Afterparty",
+    "path": "content/Sublevels/Retro Resort/Afterparty/Level 8 RR.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Level_8_RR"
+  },
+  {
+    "name": "Level 9 RR",
+    "subtitle": "Presidential Towers",
+    "difficulty": "5.2",
+    "rating": "Hazardous",
+    "mode": "Retro Resort",
+    "stage": "Afterparty",
+    "path": "content/Sublevels/Retro Resort/Afterparty/Level 9 RR.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Level_9_RR"
+  },
+  {
+    "name": "Level 10 RR",
+    "subtitle": "Observation Deck",
+    "difficulty": "4.8",
+    "rating": "Challenging",
+    "mode": "Retro Resort",
+    "stage": "Afterparty",
+    "path": "content/Sublevels/Retro Resort/Afterparty/Level 10 RR.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Level_10_RR"
+  },
+  {
+    "name": "Retro Resort II",
+    "subtitle": "",
+    "difficulty": "0",
+    "rating": "Peaceful",
+    "mode": "Retro Resort",
+    "stage": "Aquarium",
+    "path": "content/Sublevels/Retro Resort/Aquarium/Retro Resort II.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Retro_Resort_II"
+  },
+  {
+    "name": "Level 11 RR",
+    "subtitle": "Aquarium",
+    "difficulty": "2.5",
+    "rating": "Moderate",
+    "mode": "Retro Resort",
+    "stage": "Aquarium",
+    "path": "content/Sublevels/Retro Resort/Aquarium/Level 11 RR.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Level_11_RR"
+  },
+  {
+    "name": "Level 12 RR",
+    "subtitle": "Aurora Bubbles",
+    "difficulty": "2.4",
+    "rating": "Moderate",
+    "mode": "Retro Resort",
+    "stage": "Aquarium",
+    "path": "content/Sublevels/Retro Resort/Aquarium/Level 12 RR.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Level_12_RR"
+  },
+  {
+    "name": "Level 13 RR",
+    "subtitle": "Ocean Currents",
+    "difficulty": "3.2",
+    "rating": "Tricky",
+    "mode": "Retro Resort",
+    "stage": "Aquarium",
+    "path": "content/Sublevels/Retro Resort/Aquarium/Level 13 RR.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Level_13_RR"
+  },
+  {
+    "name": "Level 14 RR",
+    "subtitle": "Atlantis",
+    "difficulty": "3",
+    "rating": "Tricky",
+    "mode": "Retro Resort",
+    "stage": "Atlantis",
+    "path": "content/Sublevels/Retro Resort/Atlantis/Level 14 RR.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Level_14_RR"
+  },
+  {
+    "name": "Level 15 RR",
+    "subtitle": "Ancient Tower",
+    "difficulty": "1",
+    "rating": "Simple",
+    "mode": "Retro Resort",
+    "stage": "Atlantis",
+    "path": "content/Sublevels/Retro Resort/Atlantis/Level 15 RR.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Level_15_RR"
+  },
+  {
+    "name": "Level 16 RR",
+    "subtitle": "Reflection Plaza",
+    "difficulty": "3.2",
+    "rating": "Tricky",
+    "mode": "Retro Resort",
+    "stage": "Atlantis",
+    "path": "content/Sublevels/Retro Resort/Atlantis/Level 16 RR.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Level_16_RR"
+  },
+  {
+    "name": "Level 17 RR",
+    "subtitle": "Pastel Reefs",
+    "difficulty": "3.6",
+    "rating": "Tricky",
+    "mode": "Retro Resort",
+    "stage": "Pastel Reefs",
+    "path": "content/Sublevels/Retro Resort/Pastel Reefs/Level 17 RR.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Level_17_RR"
+  },
+  {
+    "name": "Level 18 RR",
+    "subtitle": "Reef Crest",
+    "difficulty": "4",
+    "rating": "Challenging",
+    "mode": "Retro Resort",
+    "stage": "Pastel Reefs",
+    "path": "content/Sublevels/Retro Resort/Pastel Reefs/Level 18 RR.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Level_18_RR"
+  },
+  {
+    "name": "Level 19 RR",
+    "subtitle": "Bioluminescent Waters",
+    "difficulty": "4.7",
+    "rating": "Challenging",
+    "mode": "Retro Resort",
+    "stage": "Challenger Deep",
+    "path": "content/Sublevels/Retro Resort/Challenger Deep/Level 19 RR.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Level_19_RR"
+  },
+  {
+    "name": "Level 20 RR",
+    "subtitle": "Splash Crown",
+    "difficulty": "4 - 4.3",
+    "rating": "Challenging",
+    "mode": "Retro Resort",
+    "stage": "Challenger Deep",
+    "path": "content/Sublevels/Retro Resort/Challenger Deep/Level 20 RR.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Level_20_RR"
+  },
+  {
+    "name": "Wraithmas 2024",
+    "subtitle": "The 12 Days of Wraithmas",
+    "difficulty": "0",
+    "rating": "Peaceful",
+    "mode": "Wraithmas 2024",
+    "stage": "Indoors",
+    "path": "content/Sublevels/Wraithmas 2024/Indoors/Wraithmas 2024.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Wraithmas_2024"
+  },
+  {
+    "name": "The First Day",
+    "subtitle": "",
+    "difficulty": "1.3",
+    "rating": "Simple",
+    "mode": "Wraithmas 2024",
+    "stage": "Indoors",
+    "path": "content/Sublevels/Wraithmas 2024/Indoors/The First Day.md",
+    "source": "https://remembertosmile.fandom.com/wiki/The_First_Day"
+  },
+  {
+    "name": "The Second Day",
+    "subtitle": "",
+    "difficulty": "3.1",
+    "rating": "Tricky",
+    "mode": "Wraithmas 2024",
+    "stage": "Indoors",
+    "path": "content/Sublevels/Wraithmas 2024/Indoors/The Second Day.md",
+    "source": "https://remembertosmile.fandom.com/wiki/The_Second_Day"
+  },
+  {
+    "name": "The Third Day",
+    "subtitle": "",
+    "difficulty": "2.9",
+    "rating": "Tricky",
+    "mode": "Wraithmas 2024",
+    "stage": "Snowstorm",
+    "path": "content/Sublevels/Wraithmas 2024/Snowstorm/The Third Day.md",
+    "source": "https://remembertosmile.fandom.com/wiki/The_Third_Day"
+  },
+  {
+    "name": "The Fourth Day",
+    "subtitle": "",
+    "difficulty": "4",
+    "rating": "Challenging",
+    "mode": "Wraithmas 2024",
+    "stage": "Snowstorm",
+    "path": "content/Sublevels/Wraithmas 2024/Snowstorm/The Fourth Day.md",
+    "source": "https://remembertosmile.fandom.com/wiki/The_Fourth_Day"
+  },
+  {
+    "name": "The Fifth Day",
+    "subtitle": "",
+    "difficulty": "3.5",
+    "rating": "Tricky",
+    "mode": "Wraithmas 2024",
+    "stage": "Golden Rule",
+    "path": "content/Sublevels/Wraithmas 2024/Golden Rule/The Fifth Day.md",
+    "source": "https://remembertosmile.fandom.com/wiki/The_Fifth_Day"
+  },
+  {
+    "name": "The Sixth Day",
+    "subtitle": "",
+    "difficulty": "4.2",
+    "rating": "Challenging",
+    "mode": "Wraithmas 2024",
+    "stage": "Golden Rule",
+    "path": "content/Sublevels/Wraithmas 2024/Golden Rule/The Sixth Day.md",
+    "source": "https://remembertosmile.fandom.com/wiki/The_Sixth_Day"
+  },
+  {
+    "name": "The Seventh Day",
+    "subtitle": "",
+    "difficulty": "3.8",
+    "rating": "Tricky",
+    "mode": "Wraithmas 2024",
+    "stage": "Sweet Splendor",
+    "path": "content/Sublevels/Wraithmas 2024/Sweet Splendor/The Seventh Day.md",
+    "source": "https://remembertosmile.fandom.com/wiki/The_Seventh_Day"
+  },
+  {
+    "name": "The Eighth Day",
+    "subtitle": "",
+    "difficulty": "3",
+    "rating": "Tricky",
+    "mode": "Wraithmas 2024",
+    "stage": "Sweet Splendor",
+    "path": "content/Sublevels/Wraithmas 2024/Sweet Splendor/The Eighth Day.md",
+    "source": "https://remembertosmile.fandom.com/wiki/The_Eighth_Day"
+  },
+  {
+    "name": "The Ninth Day",
+    "subtitle": "",
+    "difficulty": "3.3",
+    "rating": "Tricky",
+    "mode": "Wraithmas 2024",
+    "stage": "Aurora",
+    "path": "content/Sublevels/Wraithmas 2024/Aurora/The Ninth Day.md",
+    "source": "https://remembertosmile.fandom.com/wiki/The_Ninth_Day"
+  },
+  {
+    "name": "The Tenth Day",
+    "subtitle": "",
+    "difficulty": "3.8",
+    "rating": "Tricky",
+    "mode": "Wraithmas 2024",
+    "stage": "Aurora",
+    "path": "content/Sublevels/Wraithmas 2024/Aurora/The Tenth Day.md",
+    "source": "https://remembertosmile.fandom.com/wiki/The_Tenth_Day"
+  },
+  {
+    "name": "The Eleventh Day",
+    "subtitle": "",
+    "difficulty": "6.2",
+    "rating": "Deadly",
+    "mode": "Wraithmas 2024",
+    "stage": "Mount Mayhem",
+    "path": "content/Sublevels/Wraithmas 2024/Mount Mayhem/The Eleventh Day.md",
+    "source": "https://remembertosmile.fandom.com/wiki/The_Eleventh_Day"
+  },
+  {
+    "name": "The Twelfth Day",
+    "subtitle": "",
+    "difficulty": "3",
+    "rating": "Tricky",
+    "mode": "Wraithmas 2024",
+    "stage": "Mount Mayhem",
+    "path": "content/Sublevels/Wraithmas 2024/Mount Mayhem/The Twelfth Day.md",
+    "source": "https://remembertosmile.fandom.com/wiki/The_Twelfth_Day"
+  },
+  {
+    "name": "Claus's Retribution",
+    "subtitle": "",
+    "difficulty": "6",
+    "rating": "Deadly",
+    "mode": "Wraithmas 2024",
+    "stage": "Mount Mayhem",
+    "path": "content/Sublevels/Wraithmas 2024/Mount Mayhem/Claus's Retribution.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Claus%27s_Retribution"
+  },
+  {
+    "name": "Lobby",
+    "subtitle": "Intermission",
+    "difficulty": "0",
+    "rating": "Peaceful",
+    "mode": "Subsidiary",
+    "stage": "Preparation",
+    "path": "content/Sublevels/Lobby.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Lobby"
+  },
+  {
+    "name": "Tutorial",
+    "subtitle": "Welcome to the Abyss",
+    "difficulty": "0.3",
+    "rating": "Simple",
+    "mode": "Subsidiary",
+    "stage": "Preparation",
+    "path": "content/Sublevels/Subsidiary/Preparation/Tutorial.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Tutorial"
+  },
+  {
+    "name": "Upper Vestibule",
+    "subtitle": "Junction",
+    "difficulty": "0",
+    "rating": "Peaceful",
+    "mode": "Subsidiary",
+    "stage": "Preparation",
+    "path": "content/Sublevels/Subsidiary/Preparation/Upper Vestibule.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Upper_Vestibule"
+  },
+  {
+    "name": "Hell",
+    "subtitle": "",
+    "difficulty": "0",
+    "rating": "Peaceful",
+    "mode": "Subsidiary",
+    "stage": "Preparation",
+    "path": "content/Sublevels/Subsidiary/Preparation/Hell.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Hell"
+  },
+  {
+    "name": "Lower Vestibule",
+    "subtitle": "Pitstop",
+    "difficulty": "0",
+    "rating": "Peaceful",
+    "mode": "Subsidiary",
+    "stage": "Breather",
+    "path": "content/Sublevels/Subsidiary/Breather/Lower Vestibule.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Lower_Vestibule"
+  },
+  {
+    "name": "Limbo",
+    "subtitle": "To Be Continued",
+    "difficulty": "0",
+    "rating": "Peaceful",
+    "mode": "Subsidiary",
+    "stage": "Breather",
+    "path": "content/Sublevels/Subsidiary/Breather/Limbo.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Limbo"
+  },
+  {
+    "name": "Inception",
+    "subtitle": "Prelude",
+    "difficulty": "0",
+    "rating": "Peaceful",
+    "mode": "Subsidiary",
+    "stage": "Pseudo-sublevels",
+    "path": "content/Sublevels/Subsidiary/Pseudo-sublevels/Inception.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Inception"
+  },
+  {
+    "name": "Air of Dread",
+    "subtitle": "Concussion",
+    "difficulty": "0",
+    "rating": "Peaceful",
+    "mode": "Subsidiary",
+    "stage": "Pseudo-sublevels",
+    "path": "content/Sublevels/Subsidiary/Pseudo-sublevels/Air of Dread.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Air_of_Dread"
+  },
+  {
+    "name": "Remnant of some forgotten Tragedy",
+    "subtitle": "Malice",
+    "difficulty": "0",
+    "rating": "Peaceful",
+    "mode": "Subsidiary",
+    "stage": "Pseudo-sublevels",
+    "path": "content/Sublevels/Subsidiary/Pseudo-sublevels/Remnant of some forgotten Tragedy.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Remnant_of_some_forgotten_Tragedy"
+  },
+  {
+    "name": "The Fall",
+    "subtitle": "Betrayal",
+    "difficulty": "0",
+    "rating": "Peaceful",
+    "mode": "Subsidiary",
+    "stage": "Pseudo-sublevels",
+    "path": "content/Sublevels/Subsidiary/Pseudo-sublevels/The Fall.md",
+    "source": "https://remembertosmile.fandom.com/wiki/The_Fall"
+  },
+  {
+    "name": "PM 6:06: Depths",
+    "subtitle": "",
+    "difficulty": "0",
+    "rating": "Peaceful",
+    "mode": "Subsidiary",
+    "stage": "Pseudo-sublevels",
+    "path": "content/Sublevels/Subsidiary/Pseudo-sublevels/PM 606 Depths.md",
+    "source": "https://remembertosmile.fandom.com/wiki/PM_6%3A06%3A_Depths"
+  },
+  {
+    "name": "The Rain of Sorrows",
+    "subtitle": "",
+    "difficulty": "0",
+    "rating": "Peaceful",
+    "mode": "Subsidiary",
+    "stage": "Pseudo-sublevels",
+    "path": "content/Sublevels/Subsidiary/Pseudo-sublevels/The Rain of Sorrows.md",
+    "source": "https://remembertosmile.fandom.com/wiki/The_Rain_of_Sorrows"
+  },
+  {
+    "name": "Undone Deeds",
+    "subtitle": "",
+    "difficulty": "0",
+    "rating": "Peaceful",
+    "mode": "Subsidiary",
+    "stage": "Pseudo-sublevels",
+    "path": "content/Sublevels/Subsidiary/Pseudo-sublevels/Undone Deeds.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Undone_Deeds"
+  },
+  {
+    "name": "Dream Den",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Unspecified",
+    "mode": "Archive",
+    "stage": "Additional and historical",
+    "path": "content/Sublevels/Archive/Additional and historical/Dream Den.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Dream_Den"
+  },
+  {
+    "name": "The Lamp Shop",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Unspecified",
+    "mode": "Archive",
+    "stage": "Additional and historical",
+    "path": "content/Sublevels/Archive/Additional and historical/The Lamp Shop.md",
+    "source": "https://remembertosmile.fandom.com/wiki/The_Lamp_Shop"
+  },
+  {
+    "name": "The Caves",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Unspecified",
+    "mode": "Archive",
+    "stage": "Additional and historical",
+    "path": "content/Sublevels/Archive/Additional and historical/The Caves.md",
+    "source": "https://remembertosmile.fandom.com/wiki/The_Caves"
+  },
+  {
+    "name": "Cargo Bay",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Unspecified",
+    "mode": "Archive",
+    "stage": "Additional and historical",
+    "path": "content/Sublevels/Archive/Additional and historical/Cargo Bay.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Cargo_Bay"
+  },
+  {
+    "name": "Joke Sublevels",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Unspecified",
+    "mode": "Archive",
+    "stage": "Additional and historical",
+    "path": "content/Sublevels/Archive/Additional and historical/Joke Sublevels.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Joke_Sublevels"
+  },
+  {
+    "name": "Removed Content",
+    "subtitle": "",
+    "difficulty": "?",
+    "rating": "Unspecified",
+    "mode": "Archive",
+    "stage": "Additional and historical",
+    "path": "content/Sublevels/Archive/Additional and historical/Removed Content.md",
+    "source": "https://remembertosmile.fandom.com/wiki/Removed_Content"
+  }
+]

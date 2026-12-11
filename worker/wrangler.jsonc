@@ -1,0 +1,17 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "pm606-wiki-editor",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-07-16",
+  "observability": {
+    "enabled": true,
+  },
+  "vars": {
+    "GITHUB_OWNER": "REPLACE_WITH_YOUR_GITHUB_OWNER",
+    "GITHUB_REPO": "REPLACE_WITH_YOUR_GITHUB_REPOSITORY",
+    "GITHUB_BASE_BRANCH": "v5",
+    "ALLOWED_ORIGINS": "http://localhost:8080",
+    "TURNSTILE_HOSTNAMES": "localhost",
+    "ENVIRONMENT": "development",
+  },
+}
